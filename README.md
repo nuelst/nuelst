@@ -1,2 +1,2 @@
 > [!CAUTION]
-> **Error:** `README not found`
+> <samp><b>Error:</b> README not found</samp>
